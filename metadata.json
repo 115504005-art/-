@@ -1,0 +1,6 @@
+{
+  "name": "AI 深海創世計畫：成為海洋生態設計師",
+  "description": "面向國中生的 AI × SDGs 互動體驗遊戲，透過手繪海洋生物、AI 圖鑑建構與海洋生態生存挑戰，認識 SDG 14 與永續海洋議題。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
